@@ -29,6 +29,9 @@ and management recommendations.
 
 ## Dataset
 
+The dataset represents a fictional retail business scenario
+provided by Maven Analytics and distributed through Kaggle.
+
 | Attribute | Description |
 |---|---|
 | Reporting Period | January–June 2023 |
@@ -134,6 +137,11 @@ by day of week.
 5. Open the notebook in JupyterLab and run all cells.
 
 ## Limitations
+
+As the dataset represents a fictional business, the findings
+are specific to the provided business scenario. The analytical
+methods and decision-making framework are transferable to
+real-world retail operations.
 
 The analysis is descriptive and does not establish causal
 relationships. The six-month reporting period limits

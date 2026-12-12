@@ -4,12 +4,13 @@
 
 An end-to-end business analytics project investigating sales
 performance, revenue growth drivers, product performance,
-and operational transaction patterns across three coffee
-shop locations in New York City.
+and operational transaction patterns across three locations
+of Maven Roasters, a fictional NYC-based coffee shop business.
 
-The project combines Python-based quantitative analysis
-with interactive Tableau dashboards to develop evidence-based
-business insights and management recommendations.
+Using a publicly available transactional dataset, the project
+combines Python-based quantitative analysis with interactive
+Tableau dashboards to develop evidence-based business insights
+and management recommendations.
 
 ## Project Highlights
 

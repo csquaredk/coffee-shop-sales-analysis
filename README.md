@@ -145,6 +145,6 @@ than implemented interventions or verified financial outcomes.
 
 ## Author
 
-Michael Chen
+Changkuan Chen
 
 [LinkedIn](https://www.linkedin.com/in/changkuan-chen-b26125267)
